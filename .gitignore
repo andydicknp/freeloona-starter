@@ -1,0 +1,12 @@
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.DS_Store
+# Never commit secrets
+*.env
+.env*
+LocalSecrets.swift
+*.p8
+*.mobileprovision
