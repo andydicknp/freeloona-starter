@@ -28,7 +28,7 @@ Ready-to-open Xcode projects for **building your own companion app for the Loona
 Questions, ideas or something you built? Share it in the **[FreeLoona community](https://community.freeloona.org)**. Guides are auto-translated into 8 languages.
 
 ## Contributing
-This repository is **read-only**: changes are made only by the maintainers, so the code you download is always what the guides describe. Found a bug or have an improvement? Post it in the [forum](https://community.freeloona.org), and if it works, we'll add it here and credit you.
+Improvements are welcome! **Fork** the repository and open a **Pull Request**. Every change is reviewed and approved by the maintainer before it's merged, so the code you download always matches the guides. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. Ideas and questions go to the [forum](https://community.freeloona.org).
 
 ## Security
 Please **don't open public reports** for security problems. Use GitHub's **private vulnerability reporting** (*Security* tab → *Report a vulnerability*). See [SECURITY.md](SECURITY.md).
